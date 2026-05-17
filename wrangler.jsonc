@@ -33,8 +33,7 @@
 	 */
 	// "vars": {  "MY_VARIABLE": "production_value" }
 	"vars": { 
-		"MY_VARIABLE": "production_value" ,
-		"API_KEI": "123"
+		"MY_VARIABLE": "production_value" 
   },	
 	/**
 	 * Static Assets

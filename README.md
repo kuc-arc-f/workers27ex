@@ -21,6 +21,17 @@ Workers + D1  , API example
 * table: schema.sql
 
 ***
+* test-code
+
+```
+#add
+node test\test_bm_add.js
+#list
+node test\test_bm_list.js
+#delete
+node test\test_bm_del.js
+```
+***
 * wrangler.jsonc
 
 ```
