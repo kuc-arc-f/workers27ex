@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS BookMark (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    createdAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updatedAt DATETIME NOT NULL,
+    title TEXT NOT NULL,
+    url TEXT,
+    bmCategoryId INTEGER,
+    tag TEXT,
+    userId TEXT
+);
